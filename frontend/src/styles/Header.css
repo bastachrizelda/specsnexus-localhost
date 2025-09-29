@@ -1,0 +1,97 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem ;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f2ffee, #caf9d0);
+  width: 100%;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  font-family: 'Poppins', sans-serif; /* Added Poppins font */
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.toggle-sidebar-btn {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  color: #253f21;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.toggle-sidebar-btn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Make the page title bolder and use Poppins */
+.page-title {
+  font-size: 2.3rem !important;   /* Enlarged header */
+  font-weight: 700;
+  color: #253f21;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.datetime {
+  font-size: 1.15rem;             /* Enlarged time */
+  color: #909090;
+  text-align: right;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;               /* Slightly bolder */
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0.75rem 1rem;
+  }
+
+  .toggle-sidebar-btn {
+    font-size: 1.1rem;
+    width: 32px;
+    height: 32px;
+  }
+
+  .page-title {
+    font-size: 1.7rem !important; /* Still larger on mobile */
+  }
+
+  .datetime {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .page-title {
+    font-size: 1.2rem;
+  }
+  .datetime {
+    display: none;
+  }
+  .header:hover .datetime {
+    font-size: 0.85rem;
+  }
+}
